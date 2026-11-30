@@ -59,6 +59,11 @@ Briefing is worth most against a workspace that already holds product context or
 
 ## Validation
 
+Routine changes require a PR, independent review recorded in the PR, and a
+passing `validate` check. Changes to authentication, permissions, connector
+destinations or write authority also require explicit owner approval recorded
+in the PR. This approval is an operating rule, not an automatic GitHub review count.
+
 Validate marketplace metadata, plugin resources, MCP configuration, and skill
 frontmatter before publishing:
 
