@@ -38,7 +38,7 @@ The plugin bundles the production Zentrik remote MCP connector with four skills:
 |---|---|
 | `/zentrik:brief-product-work` | Briefs the work in front of you with the decisions, customer evidence, and open questions the workspace already holds, each attributed to a record ID. Reads only, so it needs no approval and works for read-only roles. |
 | `/zentrik:set-up-product-workspace` | Inventories the connected workspace, asks for the smallest missing set of first-party sources, routes each one to the correct Zentrik surface, applies only approved changes, and returns a setup receipt with tool-returned IDs and the next highest-value actions. |
-| `/zentrik:import-product-evidence` | Imports supplied calls, tickets, reviews, feedback, or research as evidence, one coherent source per call, with a preview and approval step for batches or ambiguous metadata. |
+| `/zentrik:import-product-evidence` | Imports supplied calls, tickets, reviews, feedback, or research as evidence, one coherent source per call, with a preview and approval step for batches or ambiguous metadata. Asked for the ideas in a call, it leaves drafts only you can see, each with the customer's own words. |
 | `/zentrik:manage-product-study` | Plans one private Study from an Idea or Initiative, refines its activities safely, reviews aggregate response coverage, and generates evidence-grounded draft findings for human review. |
 
 Claude also invokes these automatically when the task matches.

@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "zentrik",
   "displayName": "Zentrik",
-  "version": "1.4.0",
-  "description": "Bring product decisions, customer evidence, and research Studies into Claude Code.",
+  "version": "1.5.0",
+  "description": "Trace customer requests to their sources and test ideas with customers in Zentrik Studies.",
   "author": {
     "name": "Zentrik",
     "email": "support@zentrik.ai",
