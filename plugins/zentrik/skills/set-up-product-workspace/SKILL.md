@@ -7,7 +7,7 @@ description: Inspect and set up a Zentrik workspace from first-party product mat
 
 Use the connected Zentrik MCP tools. Do not depend on a particular MCP server prefix because Claude may reuse an existing connector to the same endpoint.
 
-The goal is a trustworthy workspace that helps the team make and revisit product decisions. Record count is not a success metric. Read before writing, preserve sound existing structure, and use first-party sources as the basis for product truth.
+Set up the workspace so the team can trace a request to the customer’s words, find who else has the problem and test a change with them. Read before writing, preserve sound existing structure and use first-party sources. Do not create records to meet a count.
 
 ## Workflow
 
