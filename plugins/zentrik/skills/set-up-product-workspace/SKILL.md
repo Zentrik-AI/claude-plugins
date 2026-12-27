@@ -17,7 +17,10 @@ Set up the workspace so the team can trace a request to the customer’s words, 
    - canonical product facts, capabilities, and personas -> product model
    - product-specific knowledge and constraints that change a product task -> reusable context; source material -> original source or document
    - customer, user, and market observations -> Signals
-   - evidence-backed learning, problem space, solution, and delivery commitment -> Insight, Opportunity, Idea, and Initiative respectively
+   - a finding supported by evidence -> Insight
+   - a customer need in the customer's terms -> Opportunity
+   - a proposed way to meet that need -> Idea
+   - approved work the team is preparing to deliver -> Initiative
 4. Propose the smallest useful delta. For each Context unit, name a real product task and the specific interpretation, requirement, or trade-off its content changes. Reject generic expertise, product facts already in structured records, and notes about the customer’s Zentrik evaluation, tools, setup, or intended workflow. A source, tool list, or intent to use Zentrik does not by itself change a product decision. Keep Context empty when no qualifying knowledge is available. Preserve existing IDs, parent relationships, vocabulary, and supported content; do not force counts or setup sequences.
 5. Show each phase for approval before writing. Check the available tools first. If product creation, product-level fields, context, or objectives are read-only, return an apply-ready proposal for the corresponding Zentrik surface. Do not attach material to a different product to work around a missing product write. Never misclassify unsupported content as a Signal or Discovery entity merely because a write tool exists there.
 6. Apply only approved changes with the narrowest supported write. Read back every result and retain returned public IDs. Use feature and persona mutations only for approved deltas.
