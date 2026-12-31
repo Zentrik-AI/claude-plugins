@@ -20,7 +20,7 @@ Do not create a new Study when the user is asking about an existing one. Resolve
 
 ## Plan a Study
 
-1. Read the Idea or Initiative the Study will inform. Name the question or assumption to test, such as whether customers can finish the task without their current workaround. Include any options the team is weighing.
+1. Read the Idea or Initiative the Study will inform. Name what the team needs to learn: a question it has to answer, or the assumption that would sink the Idea if it were wrong (customers would choose it, they can use it, the team can build it, the business can support it). Include any options the team is weighing.
 2. Check existing Studies linked to that record. Reuse or refine a relevant draft instead of creating a duplicate.
 3. Shape the smallest useful plan: who the team needs to learn from, what it needs to learn, the moderation mode, and activities that can answer the learning need. Preserve the user's requested method when it is workable.
 4. Show the proposed title, linked record, learning need, audience, method, and activity outline before writing. If the user explicitly asked to create that clearly scoped draft, the request is already approval; otherwise ask for approval immediately before the create call.
@@ -32,9 +32,11 @@ Never publish, distribute, invite participants, or imply that creating a draft s
 
 1. Read the Study with the get tool immediately before editing it.
 2. Confirm it is still editable and has no responses. If either condition fails, stop and explain the returned state.
-3. Preserve returned activity, option, card-sort, and prototype references unless the user explicitly asks to replace them. Use the latest returned update timestamp for concurrency control.
-4. Present the material changes and obtain approval unless the user explicitly requested those exact edits.
-5. Replace the draft plan once, then read it back and report what actually changed.
+3. Show the proposed changes and get approval before writing unless the user requested those exact edits. For local media, confirm the exact file and saved task before preparing an upload.
+4. For a Prototype Study, copy `prototypeConfiguration.revision` to `expectedRevision` in `studies.update_draft`. Use `changes` for feedback, contextual steps and event bindings. Preserve IDs and settings when replacing tasks or options.
+   - For approved media, request `prototypeMediaUpload` for that saved task. PUT only that file to the private `uploadUrl` returned by this call. Never display or log the URL. Only after a successful PUT, send the returned `attachUpload` under `prototypeConfiguration.changes` in a separate update with the expected revision.
+5. For other Studies, preserve activity, option, card-sort and prototype references unless the user asked to replace them. Use the latest returned update timestamp for concurrency control.
+6. Apply each edit once. Read the Study back and report what changed.
 
 Do not turn a refinement into a publish action. Do not retry a concurrency conflict with stale input.
 

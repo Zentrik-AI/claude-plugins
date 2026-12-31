@@ -12,7 +12,7 @@
     {
       "name": "zentrik",
       "displayName": "Zentrik",
-      "version": "1.5.1",
+      "version": "1.6.1",
       "source": "./plugins/zentrik",
       "description": "Trace customer requests to calls and tickets, prepare a brief, and test ideas with customers in a Zentrik Study. Claude works only in the workspace you select, within your role and granted scopes.",
       "category": "productivity",
