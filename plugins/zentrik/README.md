@@ -28,12 +28,12 @@ You get back the initiative behind the work, what customers actually said, and t
 
 | Skill | What it does |
 |---|---|
-| `/zentrik:brief-product-work` | Briefs the work in front of you with the decisions, customer evidence, and open questions the workspace already holds, each attributed to a record ID. Reads only, so it needs no approval and works for read-only roles. |
-| `/zentrik:set-up-product-workspace` | Inventories the connected workspace, asks for the smallest missing set of first-party sources, routes each one to the correct Zentrik surface, applies only approved changes, and returns a setup receipt with tool-returned IDs and the next highest-value actions. |
+| `/zentrik:brief-product-work` | Finds the customer reports behind a change, checks later corrections and links claims to their sources. Works for read-only roles. |
+| `/zentrik:set-up-product-workspace` | Inventories the connected workspace, asks for the smallest missing set of first-party sources, routes each one to the correct Zentrik surface, applies only approved changes, and returns a setup receipt with tool-returned IDs and remaining gaps. |
 | `/zentrik:import-product-evidence` | Imports supplied calls, tickets, reviews, feedback, or research as evidence, one coherent source per call, with a preview and approval step for batches or ambiguous metadata. Asked for the ideas in a call, it leaves drafts only you can see, each with the customer's own words. |
 | `/zentrik:manage-product-study` | Plans one private Study from an Idea or Initiative, refines its activities safely, reviews aggregate response coverage, and generates evidence-grounded draft findings for human review. |
 
-Claude also invokes them automatically when the task matches. Every skill reads before it writes, asks for approval before mutating a workspace, and reports what a tool actually returned rather than claiming success.
+Claude can also invoke these skills when the task matches. A request to import one clearly identified source or make a specific draft edit can authorize that change. Review batches and proposed merges before they run.
 
 ## Authentication
 
